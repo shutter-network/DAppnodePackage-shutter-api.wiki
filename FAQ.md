@@ -18,9 +18,8 @@ If the package installs successfully, no further action is required.
 
 If the package is not available locally, try installing it via one of the remote IPFS DAppNode gateways listed below:
 
-https://gateway.ipfs.dappnode.io
-
-https://gateway-dev.ipfs.dappnode.io
+* https://gateway.ipfs.dappnode.io
+* https://gateway-dev.ipfs.dappnode.io
 
 Use the installer URL provided in the release announcement (same URL format as above).
 
