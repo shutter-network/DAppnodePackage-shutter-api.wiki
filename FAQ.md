@@ -1,9 +1,7 @@
 ## Table of Contents
-- [How to install a DAppNode package if it is not available locally](#how-to-install-a-dappnode-package-if-it-is-not-available-locally)
+- [How to install a DAppNode package](#how-to-install-a-dappnode-package)
 
-## How to install a DAppNode package if it is not available locally
-
-If you are unable to find or install a DAppNode package, follow the steps below:
+## How to install a DAppNode package
 
 ### Step 1 — Try installing from local IPFS
 
