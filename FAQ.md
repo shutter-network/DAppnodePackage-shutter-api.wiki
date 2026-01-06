@@ -9,7 +9,8 @@ If you are unable to find or install a DAppNode package, follow the steps below:
 
 First, try installing the package using your local DAppNode IPFS.
 
-Use the installer URL: http://my.dappnode/installer/public/%2Fipfs%2F<PACKAGE_CID>
+Use the installer URL: 
+`http://my.dappnode/installer/public/%2Fipfs%2F<PACKAGE_CID>`
 
 If the package installs successfully, no further action is required.
 
